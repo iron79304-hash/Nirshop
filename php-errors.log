@@ -1,0 +1,4 @@
+[21-Jul-2026 16:59:31 Europe/Berlin] PHP Warning:  require_once(../includes/config.php): failed to open stream: No such file or directory in C:\xampp\htdocs\nirshop\admin\login.php on line 3
+[21-Jul-2026 16:59:31 Europe/Berlin] PHP Fatal error:  require_once(): Failed opening required '../includes/config.php' (include_path='.;\xampp\php\PEAR') in C:\xampp\htdocs\nirshop\admin\login.php on line 3
+[21-Jul-2026 17:00:21 Europe/Berlin] PHP Warning:  require_once(../includes/config.php): failed to open stream: No such file or directory in C:\xampp\htdocs\nirshop\admin\login.php on line 3
+[21-Jul-2026 17:00:21 Europe/Berlin] PHP Fatal error:  require_once(): Failed opening required '../includes/config.php' (include_path='.;\xampp\php\PEAR') in C:\xampp\htdocs\nirshop\admin\login.php on line 3
